@@ -23,7 +23,7 @@ Outside of that I write a lot of systems and tooling code for its own sake: a Un
 ## Right Now
 
 - Applying to **Master's programmes in Software Engineering / AI Engineering**
-- Building side projects in **machine learning engineering**, the area I want to grow into next
+- Working toward **machine learning engineering**, the area I want to grow into next
 - Helping build a **production Vue/Nuxt + Go platform** with the Meshwar Lebnen team
 
 ---
@@ -31,7 +31,7 @@ Outside of that I write a lot of systems and tooling code for its own sake: a Un
 ## Professional Experience
 
 **Full-Stack Engineer Intern, MT2** · *Jun – Aug 2026*  
-Built the **member-facing side** of a fitness-club management platform, 24 REST API controllers and the public web application, within a six-project ASP.NET Core solution (API, admin CMS, public site, shared domain/data core).
+Owned the member side of a fitness-club management platform inside a six-project ASP.NET Core solution (API, admin CMS, public site, shared domain/data core): 24 REST API controllers, the public web application, the Entity Framework Core schema and its migrations, and parts of the staff CMS.
 
 - **Computer vision & voice**: face-recognition check-in, live gym-occupancy tracking, and a **voice coach** with speech-to-speech interaction
 - **Payments**: **Stripe** checkout and webhooks, cash-order flows, and subscription/membership management
@@ -39,15 +39,15 @@ Built the **member-facing side** of a fitness-club management platform, 24 REST 
 - **Engagement**: a badges-and-rewards system, a dynamic form builder, and a "Log My Day" activity tracker
 - **Front end**: membership and profile flows, avatar storage, a full **dark-mode theme**, and mobile responsive work
 
-*Stack:* C# · ASP.NET Core (MVC + Web API) · Entity Framework Core · SQL Server · JWT auth · Stripe  
+*Stack:* C# · ASP.NET Core (MVC + Web API) · Razor · Entity Framework Core · SQL Server · JWT auth · Stripe · Groq (Whisper, Llama, vision)  
 *Company code is private, so it is not publicly viewable, happy to discuss the work in detail.*
 
 ---
 
 ## Team & Community Contributions
 
-**Full-Stack Developer, [Meshwar Lebnen](https://github.com/Meshwar-Lebnen)** · *Ongoing*  
-I help build and maintain this organisation's production web platform (public site, admin dashboard, and API), working alongside a team of three through pull requests and code review, **80+ merged pull requests** so far.
+**Full-Stack Developer, [Meshwar Lebnen](https://github.com/Meshwar-Lebnen)** · *May 2026 – Present*  
+I help build and maintain the production web platform of a Lebanese non-profit (public site, admin dashboard, and API), working alongside a team of three through pull requests and code review, **80+ merged pull requests** so far.
 
 - **Security hardening**: added a Content Security Policy to the public site and set `HttpOnly` on refresh-token cookies
 - **Performance & UX**: paginated large admin lists and capped unbounded result grids
@@ -92,9 +92,8 @@ I help build and maintain this organisation's production web platform (public si
 <p align="center">
   <!-- Tools & IDEs -->
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
@@ -104,6 +103,7 @@ I help build and maintain this organisation's production web platform (public si
   <img src="https://img.shields.io/badge/JWT%20Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
   <img src="https://img.shields.io/badge/Anthropic_SDK-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq%20(Whisper%20%7C%20Llama)-F55036?style=for-the-badge&logoColor=white"/>
 </p>
 
 ---
@@ -141,8 +141,8 @@ I help build and maintain this organisation's production web platform (public si
   *Tech:* C11, POSIX, `fork/exec`, `pipe`, `dup2`, TCP sockets, Make.
 
 - [**C# Projects**](https://github.com/Joeehabre/Csharp-Projects)  
-  CLI tools and OOP work in C#: a task manager with LINQ and JSON persistence, terminal Blackjack, generic data structures built from scratch, and four Gang-of-Four design patterns.  
-  *Tech:* C#, .NET 8, LINQ, generics, `IEnumerable<T>`.
+  CLI tools and OOP work in C#: a task manager with LINQ and JSON persistence, terminal Blackjack, generic data structures built from scratch, and four Gang-of-Four design patterns. Covered by **46 xUnit tests running in CI**.  
+  *Tech:* C#, .NET 8, LINQ, generics, `IEnumerable<T>`, xUnit.
 
 - [**Java Projects**](https://github.com/Joeehabre/Java-Projects)  
   Java CLI and GUI applications covering **object-oriented design**, **file I/O**, and **game development with Swing**.  
@@ -174,6 +174,3 @@ I help build and maintain this organisation's production web platform (public si
   <a href="https://www.instagram.com/joeehabre"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
----
-
-<h3 align="center">"Stay curious. Keep building."</h3>
