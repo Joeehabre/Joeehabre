@@ -154,18 +154,6 @@ I help build and maintain the production web platform of a Lebanese non-profit (
 
 ---
 
-## GitHub Highlights  
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Joeehabre&theme=radical"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Joeehabre&style=for-the-badge&color=blue" alt="Profile views"/>
-</p>
-
----
-
 ## Connect with Me  
 
 <p align="center">
