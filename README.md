@@ -10,8 +10,6 @@
 
 ## About Me  
 
-I'm in my **third and final year of Computer Science at AUB**.
-
 Most of what I know comes from building things end to end. I spent this summer interning at **MT2**, working across a large ASP.NET Core platform: the REST API, the database schema, Stripe payments, and the background services that keep it running. The part I enjoyed most was the AI work: a speech-to-speech coach built on Whisper and Llama, food recognition from a photo, and face-recognition check-in using embedding similarity.
 
 I also help build and maintain a production web platform for **[Meshwar Lebnen](https://github.com/Meshwar-Lebnen)**, a Lebanese non-profit, with a team of three. 80+ pull requests merged so far, all of them through review, which is where I learned to write code other people can read.
@@ -20,20 +18,12 @@ Outside of that I write a lot of systems and tooling code for its own sake: a Un
 
 ---
 
-## Right Now
-
-- Applying to **Master's programmes in Software Engineering / AI Engineering**
-- Working toward **machine learning engineering**, the area I want to grow into next
-- Helping build a **production Vue/Nuxt + Go platform** with the Meshwar Lebnen team
-
----
-
 ## Professional Experience
 
 **Full-Stack Engineer Intern, MT2** · *Jun – Aug 2026*  
 Owned the member side of a fitness-club management platform inside a six-project ASP.NET Core solution (API, admin CMS, public site, shared domain/data core): 24 REST API controllers, the public web application, the Entity Framework Core schema and its migrations, and parts of the staff CMS.
 
-- **AI features**: a speech-to-speech voice coach, food recognition from a photo, and face-recognition check-in
+- **AI features**: Whisper transcription into a Llama pipeline with multi-turn context and multilingual text-to-speech, a vision model returning structured calorie and macro estimates, and nearest-neighbour matching over face embeddings with a tuned threshold
 - **Payments**: **Stripe** checkout and webhooks, cash-order flows, and subscription and membership management
 - **Background services**: three hosted services for booking reminders, recurring class schedules, and renewal notices
 
@@ -45,7 +35,7 @@ Owned the member side of a fitness-club management platform inside a six-project
 ## Team & Community Contributions
 
 **Full-Stack Developer, [Meshwar Lebnen](https://github.com/Meshwar-Lebnen)** · *May 2026 – Present*  
-I help build and maintain the production web platform of a Lebanese non-profit (public site, admin dashboard, and API), working alongside a team of three through pull requests and code review, **80+ merged pull requests** so far.
+The platform has three parts: a public site, an admin dashboard the staff run the organisation from, and a Go API underneath. Everything ships through pull requests and peer review.
 
 - **Features end to end**: an interactive map of trails and points of interest, and the admin tools the team uses every day
 - **Security**: a Content Security Policy on the public site, `HttpOnly` refresh-token cookies, and sanitising what the API returns to the browser
@@ -60,22 +50,22 @@ I help build and maintain the production web platform of a Lebanese non-profit (
 
 <p align="center">
   <!-- Languages -->
-  <img src="https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white"/>
 </p>
 
 <p align="center">
   <!-- Frameworks & Databases -->
   <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
