@@ -12,7 +12,9 @@
 
 I'm in my **third and final year of Computer Science at AUB**.
 
-Most of what I know comes from building things end to end. I spent this summer interning at **MT2**, working across a large ASP.NET Core platform: payments, background services, and a voice-driven feature. I also contribute to **[Meshwar Lebnen](https://github.com/Meshwar-Lebnen)**, where I help build and maintain a production web platform with a team of three, working through pull requests and code review.
+Most of what I know comes from building things end to end. I spent this summer interning at **MT2**, working across a large ASP.NET Core platform: the REST API, the database schema, Stripe payments, and the background services that keep it running. The part I enjoyed most was the AI work: a speech-to-speech coach built on Whisper and Llama, food recognition from a photo, and face-recognition check-in using embedding similarity.
+
+I also help build and maintain a production web platform for **[Meshwar Lebnen](https://github.com/Meshwar-Lebnen)**, a Lebanese non-profit, with a team of three. 80+ pull requests merged so far, all of them through review, which is where I learned to write code other people can read.
 
 Outside of that I write a lot of systems and tooling code for its own sake: a Unix shell and an HTTP server in C, a thread pool and hash map in C++, and generic data structures in C#. I like understanding how things work underneath the abstractions.  
 
