@@ -155,7 +155,6 @@ I help build and maintain this organisation's production web platform (public si
 ## GitHub Highlights  
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Joeehabre&theme=radical"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Joeehabre&theme=radical"/>
 </p>
 
