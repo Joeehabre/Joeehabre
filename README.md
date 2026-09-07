@@ -33,11 +33,9 @@ Outside of that I write a lot of systems and tooling code for its own sake: a Un
 **Full-Stack Engineer Intern, MT2** · *Jun – Aug 2026*  
 Owned the member side of a fitness-club management platform inside a six-project ASP.NET Core solution (API, admin CMS, public site, shared domain/data core): 24 REST API controllers, the public web application, the Entity Framework Core schema and its migrations, and parts of the staff CMS.
 
-- **Computer vision & voice**: face-recognition check-in, live gym-occupancy tracking, and a **voice coach** with speech-to-speech interaction
-- **Payments**: **Stripe** checkout and webhooks, cash-order flows, and subscription/membership management
+- **AI features**: a speech-to-speech voice coach, food recognition from a photo, and face-recognition check-in
+- **Payments**: **Stripe** checkout and webhooks, cash-order flows, and subscription and membership management
 - **Background services**: three hosted services for booking reminders, recurring class schedules, and renewal notices
-- **Engagement**: a badges-and-rewards system, a dynamic form builder, and a "Log My Day" activity tracker
-- **Front end**: membership and profile flows, avatar storage, a full **dark-mode theme**, and mobile responsive work
 
 *Stack:* C# · ASP.NET Core (MVC + Web API) · Razor · Entity Framework Core · SQL Server · JWT auth · Stripe · Groq (Whisper, Llama, vision)  
 *Company code is private, so it is not publicly viewable, happy to discuss the work in detail.*
@@ -49,12 +47,9 @@ Owned the member side of a fitness-club management platform inside a six-project
 **Full-Stack Developer, [Meshwar Lebnen](https://github.com/Meshwar-Lebnen)** · *May 2026 – Present*  
 I help build and maintain the production web platform of a Lebanese non-profit (public site, admin dashboard, and API), working alongside a team of three through pull requests and code review, **80+ merged pull requests** so far.
 
-- **Security hardening**: added a Content Security Policy to the public site and set `HttpOnly` on refresh-token cookies
-- **Performance & UX**: paginated large admin lists and capped unbounded result grids
-- **Responsive design**: reworked filters and layouts for mobile breakpoints
-- **Accessibility & consistency**: aligned focus outlines with the design-system colour variables
-- **Reliability**: corrected error handling so server failures are no longer reported as missing content
-- **Maintenance**: upgraded the Nuxt 3.x toolchain and kept the Go backend formatted and seeded correctly
+- **Features end to end**: an interactive map of trails and points of interest, and the admin tools the team uses every day
+- **Security**: a Content Security Policy on the public site, `HttpOnly` refresh-token cookies, and sanitising what the API returns to the browser
+- **Front end**: responsive mobile layouts, collapsible filters, paginated admin lists, and design-system consistency
 
 *Stack:* Vue · Nuxt 3 · Go · templ · REST APIs  
 *These repositories are private, so the code is not publicly viewable.*
