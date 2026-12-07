@@ -28,7 +28,7 @@ Owned the member side of a fitness-club management platform inside a six-project
 - **Background services**: three hosted services for booking reminders, recurring class schedules, and renewal notices
 
 *Stack:* C# · ASP.NET Core (MVC + Web API) · Razor · Entity Framework Core · SQL Server · JWT auth · Stripe · Groq (Whisper, Llama, vision)  
-*Company code is private, so it is not publicly viewable, happy to discuss the work in detail.*
+*Company code is private and not publicly viewable; happy to discuss the work in detail.*
 
 ---
 
@@ -83,7 +83,10 @@ The platform has three parts: a public site, an admin dashboard the staff run th
 </p>
 
 <p align="center">
-  <!-- APIs & AI -->
+  <!-- APIs, ML & AI -->
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/JWT%20Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
@@ -97,6 +100,10 @@ The platform has three parts: a public site, an admin dashboard the staff run th
 
 ### Applications
 
+- [**Kepler Exoplanet Classifier**](https://github.com/Joeehabre/Kepler-Exoplanet-Classifier)  
+  Leak-free machine learning pipeline and CLI for vetting **9,564 NASA Kepler transit candidates** under host-star grouped splitting (`kepid`). Benchmarks tuned **XGBoost** against PyTorch **ResNet-MLP** and **FT-Transformer** architectures with disjoint Temperature Scaling (**0.9710 test ROC-AUC**, **17.5% lower test ECE**), exact **TreeSHAP** per-candidate explanations, precision-targeted follow-up thresholds, and batch CSV vetting.  
+  *Tech:* Python, PyTorch, XGBoost, scikit-learn, SciPy, TreeSHAP, pytest.
+
 - [**BookShelf**](https://github.com/Joeehabre/BookShelf-MVC)  
   A reading-tracker web app built with **ASP.NET Core MVC**: dashboard with reading stats and a live chart, full CRUD, search and filtering, and server/client-side validation.  
   *Tech:* C#, ASP.NET Core MVC, Entity Framework Core, SQLite, Bootstrap, Chart.js.
@@ -108,7 +115,7 @@ The platform has three parts: a public site, an admin dashboard the staff run th
 ### University Projects *(team)*
 
 - [**AUB Course Review Platform**](https://github.com/Joeehabre/Course-Reviews-Project)  
-  Full-stack platform where AUB students anonymously review courses and professors, verified access, moderated content. Five-person team project for **CMPS 271**; I wrote the admin API and worked on the reviews page, routing, and landing page.  
+  Full-stack platform where AUB students anonymously review courses and professors, with verified access and moderated content. Five-person team project for **CMPS 271**; I wrote the admin API and worked on the reviews page, routing, and landing page.  
   *Tech:* React, Vite, FastAPI, SQLAlchemy, PostgreSQL, Alembic.
 
 - [**Connect-4**](https://github.com/Joeehabre/Connect4-240-Project)  
@@ -134,7 +141,7 @@ The platform has three parts: a public site, an admin dashboard the staff run th
   *Tech:* Java 17, Swing, collections, file persistence.
 
 - [**Python Projects**](https://github.com/Joeehabre/Python-Projects)  
-  Practical Python utilities and mini-apps, calculator, weather client, secure password generator, Snake, and a to-do manager.  
+  Practical Python utilities and mini-apps: calculator, weather client, secure password generator, Snake, and a to-do manager.  
   *Tech:* Python 3, `requests`, Pygame, JSON persistence.
 
 ---
