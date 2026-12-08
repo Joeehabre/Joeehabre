@@ -129,7 +129,7 @@ The platform has three parts: a public site, an admin dashboard the staff run th
   *Tech:* C++17/20, templates, STL, `std::thread`, `std::packaged_task`, condition variables.
 
 - [**C Projects**](https://github.com/Joeehabre/C-Projects)  
-  Systems programming in C featuring a **mini Unix shell** (pipes, redirection, background jobs) and a **static HTTP/1.0 server** with path-traversal protection.  
+  Systems programming in C featuring a **mini Unix shell** (pipes, redirection, background jobs) and a **static HTTP/1.1 server** with path-traversal protection.  
   *Tech:* C11, POSIX, `fork/exec`, `pipe`, `dup2`, TCP sockets, Make.
 
 - [**C# Projects**](https://github.com/Joeehabre/Csharp-Projects)  
