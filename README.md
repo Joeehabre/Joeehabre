@@ -115,7 +115,7 @@ The platform has three parts: a public site, an admin dashboard the staff run th
 ### University Projects *(team)*
 
 - [**AUB Course Review Platform**](https://github.com/Joeehabre/Course-Reviews-Project)  
-  Full-stack platform where AUB students anonymously review courses and professors, with verified access and moderated content. Five-person team project for **CMPS 271**; I wrote the admin API and worked on the reviews page, routing, and landing page.  
+  Full-stack platform where AUB students anonymously review courses and professors, with verified access and moderated content. Started as a five-person **CMPS 271** project (admin API, moderation dashboard, review interactions, routing), then extended with batch review endpoints, rating distribution analytics, department filters, async ORM eager-loading fixes, and linear Alembic migrations.  
   *Tech:* React, Vite, FastAPI, SQLAlchemy, PostgreSQL, Alembic.
 
 - [**Connect-4**](https://github.com/Joeehabre/Connect4-240-Project)  
@@ -133,7 +133,7 @@ The platform has three parts: a public site, an admin dashboard the staff run th
   *Tech:* C11, POSIX, `fork/exec`, `pipe`, `dup2`, TCP sockets, Make.
 
 - [**C# Projects**](https://github.com/Joeehabre/Csharp-Projects)  
-  CLI tools and OOP work in C#: a task manager with LINQ and JSON persistence, terminal Blackjack, generic data structures built from scratch, and four Gang-of-Four design patterns. Covered by **46 xUnit tests running in CI**.  
+  CLI tools and OOP work in C#: a task manager with LINQ and JSON persistence, terminal Blackjack, generic data structures built from scratch, and four Gang-of-Four design patterns. Covered by **50 xUnit tests running in CI**.  
   *Tech:* C#, .NET 8, LINQ, generics, `IEnumerable<T>`, xUnit.
 
 - [**Java Projects**](https://github.com/Joeehabre/Java-Projects)  
@@ -149,7 +149,7 @@ The platform has three parts: a public site, an admin dashboard the staff run th
 ## Connect with Me  
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/joe-habre/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/joe-habre/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B"/></a>
   <a href="mailto:joehabre48@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.instagram.com/joeehabre"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
